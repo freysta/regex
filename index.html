@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Validação com Regex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Formulário de Validação</h1>
+        <form id="validationForm">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: João Silva">
+                    <span class="error" id="nomeError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="cpf">CPF:</label>
+                    <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00">
+                    <span class="error" id="cpfError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="rg">RG:</label>
+                    <input type="text" id="rg" name="rg" placeholder="00.000.000-0">
+                    <span class="error" id="rgError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="dataNascimento">Data de Nascimento:</label>
+                    <input type="text" id="dataNascimento" name="dataNascimento" placeholder="DD/MM/AAAA">
+                    <span class="error" id="dataNascimentoError"></span>
+                </div>
+                <div class="form-group" id="responsavelGroup" style="display: none;">
+                    <label for="responsavel">Responsável Legal:</label>
+                    <input type="text" id="responsavel" name="responsavel" placeholder="Nome do responsável">
+                    <span class="error" id="responsavelError"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contato</legend>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+                    <span class="error" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="text" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    <span class="error" id="telefoneError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="whatsapp">WhatsApp:</label>
+                    <input type="text" id="whatsapp" name="whatsapp" placeholder="(00) 90000-0000">
+                    <span class="error" id="whatsappError"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Endereço</legend>
+                <div class="form-group">
+                    <label for="cep">CEP:</label>
+                    <input type="text" id="cep" name="cep" placeholder="00000-000">
+                    <span class="error" id="cepError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="numeroCasa">Número da Casa:</label>
+                    <input type="text" id="numeroCasa" name="numeroCasa" placeholder="123 ou 123A">
+                    <span class="error" id="numeroCasaError"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Dados Específicos</legend>
+                <div class="form-group">
+                    <label for="senha">Senha Forte:</label>
+                    <input type="password" id="senha" name="senha" placeholder="Mín 10 chars, maiúscula, minúscula, número, símbolo">
+                    <span class="error" id="senhaError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="confirmacaoSenha">Confirmação de Senha:</label>
+                    <input type="password" id="confirmacaoSenha" name="confirmacaoSenha" placeholder="Repita a senha">
+                    <span class="error" id="confirmacaoSenhaError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="placa">Placa de Veículo:</label>
+                    <input type="text" id="placa" name="placa" placeholder="ABC-1234 ou ABC1D23">
+                    <span class="error" id="placaError"></span>
+                </div>
+                <div class="form-group" id="cnhGroup" style="display: none;">
+                    <label for="cnh">CNH:</label>
+                    <input type="text" id="cnh" name="cnh" placeholder="Número da CNH">
+                    <span class="error" id="cnhError"></span>
+                </div>
+                <div class="form-group" id="categoriaCnhGroup" style="display: none;">
+                    <label for="categoriaCnh">Categoria CNH:</label>
+                    <select id="categoriaCnh" name="categoriaCnh">
+                        <option value="">Selecione</option>
+                        <option value="A">A</option>
+                        <option value="B">B</option>
+                        <option value="C">C</option>
+                        <option value="D">D</option>
+                        <option value="E">E</option>
+                    </select>
+                    <span class="error" id="categoriaCnhError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="pis">PIS/PASEP:</label>
+                    <input type="text" id="pis" name="pis" placeholder="000.00000.00-0">
+                    <span class="error" id="pisError"></span>
+                </div>
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
